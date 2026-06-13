@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="../图片/favicon.ico" >
+  <title>账号注册</title>
+  <style>
+    body {
+      /* 设置背景渐变 */
+      background: linear-gradient(to right, #7266a1, #edd281);
+      display: flex;
+      justify-content: center;
+    }
+
+    .a {
+      position: relative;
+      top: 100px;
+      width: 1100px;
+      height: 550px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, .8);
+      display: flex;
+    }
+
+    .b {
+      width: 800px;
+      height: 550px;
+      background-image: url("../images/登录注册背景.jpg");
+      /* 让图片适应大小 */
+      background-size: cover;
+    }
+
+    .c {
+      width: 300px;
+      height: 550px;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .d {
+      width: 250px;
+      height: 500px;
+    }
+
+    .d h1 {
+      font: 900 30px '';
+    }
+
+    .e,
+    .f {
+      width: 230px;
+      margin: 20px 0;
+      outline: none;
+      border: 0;
+      padding: 10px;
+      border-bottom: 3px solid rgb(80, 80, 170);
+      font: 900 16px '';
+    }
+
+    .g {
+      position: absolute;
+      margin: 20px;
+      bottom: 40px;
+      display: block;
+      width: 200px;
+      height: 60px;
+      font: 900 27px '';
+      color: white;
+      text-decoration: none;
+      line-height: 50px;
+      border-radius: 30px;
+      background: linear-gradient(to left, #7266a1, #edd281);
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="a">
+    <div class="b"></div>
+    <div class="c">
+      <div class="d">
+        <h1>账号注册</h1>
+        <input type="text" class="e" id="keyword1" placeholder="用户名" autocomplete="off">
+        <input type="password" class="f" id="keyword2" placeholder="密码" autocomplete="off">
+        <input type="password" class="f" id="keyword3" placeholder="密码" autocomplete="off">
+        <button class="g">立即注册</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    
+   
+    var g = document.querySelector('.g');
+    g.addEventListener('click', function () {
+      var keyword1 = document.getElementById('keyword1').value;
+    var keyword2 = document.getElementById('keyword2').value;
+    var keyword3 = document.getElementById('keyword3').value;
+      console.log(keyword1,keyword2,keyword3)
+      localStorage.setItem('account', keyword1);
+      localStorage.setItem('password', keyword2);
+      if (keyword2 === keyword3 && keyword2 !== "" && keyword3 !== "" && keyword1 !== "" ) {
+        alert("注册成功");
+        window.location.href = "登录.html";
+      }
+      else if (keyword1 === "") {
+        alert("账号不能为空");
+      }
+      else if (keyword2 === "") {
+        alert("密码不能为空,请输入密码!");
+      }
+      else if (keyword3 === "") {
+        alert("请再次确认密码!");
+      }
+      else if (keyword2 !== keyword3 && keyword2 !== "" && keyword3 !== "" && keyword1 !== "") {
+        alert("两次输入的密码不一样,请重新输入！");
+      }
+    });
+  </script>
+</body>
+
+</html>

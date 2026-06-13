@@ -1,0 +1,119 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+  }
+  
+  a {
+    text-decoration: none;
+    color: rgb(194, 184, 169);
+  }
+  
+  .box {
+    width: 1100px;
+    margin: auto;
+    font-size: 0;
+  }
+  
+  /* 头部 */
+  header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+  }
+  
+  header img {
+    width: 120px;
+    height: 80px;
+  }
+  
+  header div {
+    display: flex;
+    align-items: center;
+  
+  }
+  
+  header input {
+    height: 32px;
+  }
+  
+  header p {
+    background-color: rgb(68, 40, 15);
+    color: rgb(197, 179, 153);
+    padding: 5px 15px;
+    font-size: 16px;
+  }
+  
+  /* 导航 */
+  nav {
+    line-height: 60px;
+    width: 100%;
+    background-color: rgb(68, 40, 15);
+    font-size: 18px;
+  }
+  
+  nav ul {
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+  }
+  
+  nav li {
+    padding: 0 40px;
+  }
+  
+  nav a :hover {
+    background-color: rgb(187, 155, 133);
+    color: rgb(68, 40, 15);
+  }
+  
+  .active {
+    background-color: rgb(187, 155, 133);
+    color: rgb(68, 40, 15);
+  }
+  
+  /* banner */
+  .banner {
+    object-fit: cover;
+    width: 100%;
+    height: 505px;
+    background-size: contain;
+  }
+  
+  /* 标题 */
+  .title {
+    text-align: center;
+    font-size: 30px;
+    color: rgb(194, 184, 169);
+    margin-bottom: 30px;
+  }
+  
+  /* 主内容 */
+  .main {
+    padding: 20px;
+    background-color: hsl(19, 58%, 7%);
+    width: 1100px;
+    margin: auto;
+    font-size: 0;
+  }
+  
+  /* 底部 */
+  footer {
+    width: 1100px;
+    margin: auto;
+    font-size: 0;
+    text-align: center;
+    background-color: rgb(8, 6, 5);
+    color: rgb(217, 207, 191);
+    font-size: 21px;
+    line-height: 90px;
+  }
+  
+    
+   body {
+        /* 设置背景渐变 */
+        background: linear-gradient(to right, #7266a1, #edd281);
+      
+      }
+      

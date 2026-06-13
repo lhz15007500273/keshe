@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+    <link rel="icon" href="../图片/favicon.ico">
+  <title>宠物百科</title>
+  <link rel="stylesheet" href="../css/全局.css">
+  <style>
+    /* 导航 */
+    .nav {
+      line-height: 60px;
+      font-size: 20px;
+    }
+
+    .nav ul {
+      width: 100%;
+      display: flex;
+    }
+
+    .nav li {
+      padding: 0 40px;
+      border: 1px solid rgb(68, 40, 15);
+      margin-right: 15px;
+    }
+
+    .nav a :hover {
+      background-color: rgb(187, 155, 133);
+      color: rgb(68, 40, 15);
+    }
+
+
+
+    .center {
+      color: rgb(194, 184, 169);
+
+    }
+
+    .item_active {
+      background-color: rgb(187, 155, 133);
+      color: rgb(68, 40, 15);
+    }
+
+    .center p {
+      line-height: 40px;
+      font-size: 16px;
+    }
+
+
+
+    .images {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 40px;
+    }
+
+    .images img {
+      border-radius: 10px;
+      width: 90%;
+      height: 260px;
+      transition: all .3s ease .1s;
+    }
+
+    .images img:nth-child(odd) {
+      margin-top: 30px;
+    }
+
+    .images img:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <header>
+      <img src="../图片/3.jpg">
+    </header>
+   <!-- 导航 -->
+   <nav>
+    <ul>
+      <a href="./首页.html">
+        <li>首页</li>
+      </a>
+      <a href="./基础知识.html">
+        <li>基础知识</li>
+      </a>
+      <a href="./宠物图鉴.html">
+        <li>宠物图鉴</li>
+      </a>
+      <a href="./洛克论坛.html">
+        <li>洛克论坛</li>
+      </a>
+      <a href="联系我们.html">
+        <li>联系我们</li>
+      </a>
+    </ul>
+  </nav>
+    <!-- banner -->
+    <img class="banner" src="../图片/百科.jpg" alt="">
+
+    <!-- 主内容 -->
+    <div class="main ">
+      <h1 class="title">热门宠物</h1>
+      <div class="images">
+        <a href="战钺蟠龙.html"><img src="../images/蟠龙.jpg" alt=""></a>
+        <a href="戮影龙皇.html"><img src="../images/龙皇.jpg" alt=""></a>
+        <a href="凌羽圣翼王.html"><img src="../images/翼王.jpg" alt=""></a>
+        <a href="破启幽王.html"><img src="../images/幽王.jpg" alt=""></a>
+        <a href="流萤蝶后.html"><img src="../images/虫王.jpg" alt=""></a>
+        </a>
+      </div>
+      <div class="images">
+        <a href="春分.html"><img src="../images/春分.jpg" alt=""></a>
+        <a href="神圣大天使.html"><img src="../images/大天使.jpg" alt=""></a>
+        <a href="苍蛇小少主.html"><img src="../images/苍蛇.jpg" alt=""></a>
+        <a href="千泷.html"><img src="../images/千泷.jpg" alt=""></a>
+        <a href="幻光迪莫.html"><img src="../images/迪莫.jpg" alt=""></a>
+      </div>
+    </div>
+    <!-- 页脚 -->
+    <footer>
+      Welcome TO Roco kingdom
+    </footer>
+  </div>
+</body>
+
+</html>

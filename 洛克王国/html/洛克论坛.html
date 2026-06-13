@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>洛克论坛</title>
+<link rel="icon" href="../图片/favicon.ico">
+<link rel="stylesheet" href="../css/论坛.css">
+</head>
+<body>
+<div class="a">
+    <header>
+        <img src="../图片/3.jpg">
+      </header>
+    <div class="b">
+        <div class="c">
+            <div class="d">
+                <a href="关于洛克.html">
+                    <section class="mod model-1">
+                    <div class="menu">
+                      <div class="bar"></div>
+                      <div class="bar"></div>
+                      <div class="bar"> </div>
+                    </div>
+                </section>
+                </a>
+                <h2>洛克论坛</h2>
+                <form id="messageForm" onsubmit="return submitMessage()">
+                    <textarea id="message" name="message" placeholder="在这里留下您的留言"></textarea>
+                    <input type="submit" value="提交留言">
+                </form>
+                <div id="messageList"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    var messages = JSON.parse(localStorage.getItem("messages")) || [];
+    function displayMessages() {
+        var messageList = document.getElementById("messageList");
+        messageList.innerHTML = "";
+        messages.forEach(function(message, index) {
+            var messageContainer = document.createElement("div");
+            messageContainer.className = "message-container";
+
+            var messageText = document.createElement("div");
+            messageText.className = "message";
+            messageText.textContent = message;
+            messageContainer.appendChild(messageText);
+
+            var deleteButton = document.createElement("i");
+            deleteButton.className = "fas fa-times delete-message";
+            deleteButton.onclick = function() {
+                deleteMessage(index);
+            };
+            messageContainer.appendChild(deleteButton);
+
+            var commentInput = document.createElement("input");
+            commentInput.className = "comment-input";
+            commentInput.placeholder = "在这里添加评论";
+            commentInput.onchange = function() {
+                addComment(index, this.value);
+            };
+            messageContainer.appendChild(commentInput);
+
+            if (localStorage.getItem("comments-" + index)) {
+                var comments = JSON.parse(localStorage.getItem("comments-" + index));
+                comments.forEach(function(comment, commentIndex) {
+                    var commentText = document.createElement("div");
+                    commentText.className = "comment";
+                    commentText.textContent = comment;
+                    messageContainer.appendChild(commentText);
+
+                    var deleteCommentButton = document.createElement("i");
+                    deleteCommentButton.className = "fas fa-times delete-comment";
+                    deleteCommentButton.onclick = function() {
+                        deleteComment(index, commentIndex);
+                    };
+                    commentText.appendChild(deleteCommentButton);
+                });
+            }
+
+            messageList.appendChild(messageContainer);
+        });
+    }
+
+    function submitMessage() {
+        var messageInput = document.getElementById("message");
+        var message = messageInput.value.trim();
+        
+        if (message === "") {
+            alert("请填写留言内容。");
+            return false;
+        }
+        
+        messages.push(message);
+        localStorage.setItem("messages", JSON.stringify(messages));
+        
+        displayMessages();
+        messageInput.value = "";
+
+        return false;
+    }
+    
+    function addComment(messageIndex, comment) {
+        if (!comment) {
+            return;
+        }
+
+        var comments = JSON.parse(localStorage.getItem("comments-" + messageIndex)) || [];
+        comments.push(comment);
+        localStorage.setItem("comments-" + messageIndex, JSON.stringify(comments));
+
+        displayMessages();
+    }
+
+    function deleteMessage(messageIndex) {
+        messages.splice(messageIndex, 1);
+        localStorage.setItem("messages", JSON.stringify(messages));
+
+        localStorage.removeItem("comments-" + messageIndex);
+
+        displayMessages();
+    }
+
+    function deleteComment(messageIndex, commentIndex) {
+        var comments = JSON.parse(localStorage.getItem("comments-" + messageIndex));
+        comments.splice(commentIndex, 1);
+        localStorage.setItem("comments-" + messageIndex, JSON.stringify(comments));
+
+        displayMessages();
+    }
+
+    displayMessages();
+
+    document.querySelector('#message').addEventListener('keydown',function(e){
+        console.log(e.keyCode)
+        if(e.keyCode === 13){
+        submitMessage();
+    }
+    })</script>
+</body>
+</html>

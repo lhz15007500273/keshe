@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/8b79e265-105c-4ac1-9ce6-3b77b19b08bc/console.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/cn/itcast/dao/impl/ActivityDaoImpl.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/cn/itcast/dao/impl/UserDaoImpl.java" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/src/cn/itcast/dao/impl/VolunteerDaoImpl.java" dialect="MySQL" />
+    <file url="PROJECT" dialect="MySQL" />
+  </component>
+</project>

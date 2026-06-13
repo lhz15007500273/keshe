@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="../图片/favicon.ico" >
+  <title>基础知识</title>
+  <link rel="stylesheet" href="../css/全局.css">
+  <style>
+    /* 轮播图 */
+    .shell {
+      width: 100%;
+      height: 505px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .images {
+      width: 600%;
+      height: 100%;
+      display: flex;
+      position: absolute;
+      left: 0;
+      transition: .2s;
+    }
+
+    .images .img {
+      width: 16.66%;
+      height: 505px;
+      background-size: cover;
+    }
+
+
+    .img:nth-child(1) { background-image: url("../images/背0.jpg"); }
+    .img:nth-child(2) { background-image: url("../images/百科1.jpg"); }
+    .img:nth-child(3) { background-image: url("../images/百科2.jpg"); }
+    .img:nth-child(4) { background-image: url("../images/百科3.jpg"); }
+    .img:nth-child(5) { background-image: url("../images/百科4.jpg"); }
+    .img:nth-child(6) { background-image: url("../images/百科5.png"); }
+
+
+    .min-images {
+      display: flex;
+      justify-content: space-evenly;
+      position: absolute;
+      bottom: 20px;
+      width: 40%;
+      z-index: 999;
+      right: 30%;
+    }
+
+    .min {
+      width: 16px;
+      background-color: white;
+      height: 16px;
+      cursor: pointer;
+      border-radius: 50%;
+      background-size: cover;
+      background-position: -20px 0;
+    }
+
+
+
+    
+
+    .main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 20px 0;
+    }
+
+    .center {
+      display: flex;
+      width: 80%;
+      border: 4px solid rgb(134, 110, 81);
+      padding: 10px;
+      color: rgb(194, 184, 169);
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+
+    .center img {
+      width: 30%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .ding2 {
+      padding: 10px;
+      width: 70%;
+    }
+
+    .ding2 h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .ding2 ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .ding2 li {
+      line-height: 1.5;
+      font-size: 16px;
+    }
+    
+    .deng{
+      padding:12px 6px 1px;
+      margin-left:12px;
+      border-left:2px solid;
+      font-size:0;
+}
+
+footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 80%;
+      margin: 0 auto;
+      padding: 10px;
+      border-top: 4px solid rgb(134, 110, 81);
+      color: rgb(194, 184, 169);
+      box-sizing: border-box;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <header>
+      <img src="../图片/3.jpg" alt="Logo">
+    </header>
+    <!-- 导航 -->
+    <nav>
+      <ul>
+        <a href="./首页.html">
+          <li>首页</li>
+        </a>
+        <a href="./基础知识.html">
+          <li>基础知识</li>
+        </a>
+        <a href="./宠物图鉴.html">
+          <li>宠物图鉴</li>
+        </a>
+        <a href="./洛克论坛.html">
+          <li>洛克论坛</li>
+        </a>
+        <a href="联系我们.html">
+          <li>联系我们</li>
+        </a>
+      </ul>
+    </nav>
+    <!-- 轮播图 -->
+    <div class="shell">
+      <ul class="images">
+        <li class="img"></li>
+        <li class="img"></li>
+        <li class="img"></li>
+        <li class="img"></li>
+        <li class="img"></li>
+        <li class="img"></li>
+      </ul>
+      <ul class="min-images">
+        <li class="min"></li>
+        <li class="min"></li>
+        <li class="min"></li>
+        <li class="min"></li>
+        <li class="min"></li>
+        <li class="min"></li>
+      </ul>
+      <div class="button">
+        <div class="button-left"></div>
+        <div class="button-right"></div>
+      </div>
+    </div>
+    <!-- 主内容 -->
+    <div class="main">
+      <div class="center">
+        <img src="../图片/人物.png" alt="">
+        <div class="ding2">
+          <h2>人物角色</h2>
+          <ul>
+            <li>玩家在游戏中扮演的角色为小洛克。每个小洛克都有自己独特的昵称，还可通过佩戴徽章、称号来彰显自己的身份。
+              人物装扮分为新炫装和传统装扮，传统装扮画风偏Q版，新炫装人身更长，二者可以自由切换。除了游戏社区外，
+              洛克快打、超级星工场也能对角色进行装扮。积累学分可提升人物等级，人物具有体能、智慧、魅力三项能力，
+              玩小游戏或观看剧情可增加学分能力。在场景中任意点击可以控制人物走位，使用变形魔法可暂时变换人物形象。
+              玩家可以通过发起战斗、交易道具、添加好友、拜访家园等方式进行交互，使用屏蔽功能可隐藏其他玩家及聊天气泡。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="center">
+        <img src="../图片/宠物.png" alt="">
+        <div class="ding2">
+          <h2>宠物设定</h2>
+          <ul>
+            <li>宠物是小洛克并肩战斗的伙伴，可使用咕噜球捕捉、孵化宠物蛋等方式获得，强力宠物主要通过任务活动获得。
+              宠物天生拥有至少1个、至多2个属性，并具有精力、物攻、魔攻、物防、魔抗、速度、命中、闪避、暴击9项能力，
+              除命中、闪避、暴击为固定值外，其余6项能力主要取决于宠物的种族值。宠物的种族值天生不变
+              ，但可以通过升级、进化、修正性格、洗练天赋、分配努力值、添加亲密值、穿戴装备、培养守护兽、激活血脉天赋来提升能力。
+              每只宠物最多同时携带4项技能，升级可以领悟新技能，特定宠物可通过遗传、技能石等方式学习技能。携带在背包的宠物可以参与战斗
+              ，或是设置跟随展示。除了宠物背包外，宠物还能寄存在宠物仓库、家园锻炼等位置，无亲密关系的仓库宠物可以放生
+              ，消失前可以随时取回。收集宠物点亮图鉴，可在宠物收集排行榜上查看全服排行，完成万象集任务还可领取奖励。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="center">
+        <img src="../图片/战斗.png" alt="">
+        <div class="ding2">
+          <h2>战斗界面</h2>
+          <ul>
+            <li>信息区：位于上方。左右两侧显示宠物属性、亲密度、装备、守护兽、血脉天赋、当前血量、异常状态、强化等级，
+              若对方为野生宠物还会显示捕捉率；正中间显示倒计时，以及场上的天气环境情况。</li>
+              <li>动态区：位于左下角。记录双方宠物的出场、阵亡，技能的命中、暴击、miss，伤害的克制、抵抗，
+                异常状态的施加、解除，强化等级的上升、下降等情况。</li>
+                <li>功能区：位于下方。默认显示战斗栏，点击右侧功能菜单可切换，按钮熄灭时无法使用对应功能。</li>
+                <li>战斗栏：查看技能的属性、类型、威力、PP、技能速度，点击技能槽可使用技能。</li>
+                <li>宠物栏：查看我方宠物的属性、血量、技能、存活情况，点击宠物头像可更换宠物。</li>
+                <li>恢复栏：查看背包中的HP药剂、PP泉水、状态药水，点击药剂图标可使用药剂。</li>
+                <li>捕捉栏：查看背包中的咕噜球，点击咕噜球图标可捕捉宠物。</li>
+                <li>逃跑：逃离战斗。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="center">
+        <img src="../图片/背包.png" alt="">
+        <div class="ding2">
+          <h2>物品道具</h2>
+          <ul>
+            <li>游戏各类道具大多存放于人物背包，部分可寄存在衣橱、家居仓库、装备背包等位置。打开其他玩家信息面板，可请求交易，以物换物。</li>
+            <ul>
+              <li>新炫装：包括帽子、上衣、裤子、鞋子、翅膀、手持、坐骑、背景等。</li>
+              <li>旧装扮：分为精致装扮、魔法装扮、普通装扮，普通装扮又包括头部、身体、足部、背部、手持等。</li>
+              <li>战斗道具：包括药剂、咕噜球、经验道具、能力道具、技能石等。</li>
+              <li>家园农场道具：包括种子、农作物、化肥、稻草人、农场装扮、家园材料等。</li>
+              <li>培育蛋：玩家培育出的宠物蛋。</li>
+              <li>其他道具：包括任务道具、采集道具、合成道具、魔法材料等。</li>
+              <li>洛克贝：通过出售物品或活动任务获得，可用于购买物品。</li>
+              <li>洛克钻：通过充值或活动任务获得，可用于购买宠物与物品。</li>
+            </ul>
+            
+          </ul>
+        </div>
+      </div>
+      <div class="center">
+        <img src="../图片/场景.png" alt="">
+        <div class="ding2">
+          <h2>场景地图</h2>
+          <ul>
+            <li>点击场景上方的地图按钮可以查看世界地图，点击场景名称可打开当前区域地图。使用地图可以快速传送至对应场景，
+              部分地图需要完成徽章任务才能解锁传送功能。洛克王国共有30余个一级场景，400余个二级场景。天空场景需要使用御风术进入，
+              海底场景需要使用辟水咒进入，部分场景仅对VIP开放。点击场景宠物可触发战斗，战斗或进图可能刷出稀有宠物。
+              点击场景NPC可触发对话、剧情，或是打开活动界面。每个场景都配有背景音乐，一些场景分布着小游戏、宠物特训、职业打工，
+              可能隐藏有魔法材料、发现之旅等“彩蛋”。</li>
+          </ul>
+        </div>
+      </div>
+       <!-- 页脚 -->
+     <footer>
+      Welcome TO Roco Kingdom
+    </footer>
+  </div>
+  
+  <script src="../js/roco.js"></script>
+</body>
+</html>
